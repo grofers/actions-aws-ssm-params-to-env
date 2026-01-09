@@ -19,6 +19,6 @@
   "homepage": "https://github.com/Produce8/aws-ssm-params-to-env#readme",
   "dependencies": {
     "@actions/core": "^1.2.6",
-    "aws-sdk": "^2.770.0"
+    "aws-sdk": "^2.1693.0"
   }
 }
